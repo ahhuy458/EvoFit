@@ -1,0 +1,7 @@
+{
+  "name": "EvoFit",
+  "description": "A full-featured nutrition and fitness tracking application inspired by Cronometer, using Gemini API for its food database. Track your diet, analyze nutrients, and reach your health goals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
